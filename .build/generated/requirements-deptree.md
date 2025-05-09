@@ -136,7 +136,7 @@ requests-oauthlib 2.0.0 OAuthlib authentication support for Requests.
     `-- urllib3 >=1.21.1,<3 
 schema 0.7.7 Simple data validation library
 simplejson 3.20.1 Simple, fast, extensible JSON encoder/decoder for Python
-subliminal 2.2.1 Subtitles, faster than your thoughts
+subliminal 2.3.2 Subtitles, faster than your thoughts
 |-- babelfish >=0.6.1
 |   `-- importlib-metadata >=4.6,<5.0 
 |       `-- zipp >=0.5 
@@ -148,12 +148,12 @@ subliminal 2.2.1 Subtitles, faster than your thoughts
 |-- click-option-group >=0.5.6
 |   `-- click >=7.0,<9 
 |       `-- colorama * 
+|-- defusedxml >=0.7.1
 |-- dogpile-cache >=1.0
 |   |-- decorator >=4.0.0 
 |   |-- stevedore >=3.0.0 
 |   |   `-- pbr >=2.0.0 
 |   `-- typing-extensions >=4.0.1 
-|-- enzyme >=0.5.0
 |-- guessit >=3.0.0
 |   |-- babelfish >=0.6.0 
 |   |   `-- importlib-metadata >=4.6,<5.0 
@@ -161,9 +161,26 @@ subliminal 2.2.1 Subtitles, faster than your thoughts
 |   |-- python-dateutil * 
 |   |   `-- six >=1.5 
 |   `-- rebulk >=3.2.0 
+|-- knowit >=0.5.5
+|   |-- babelfish >=0.6.1,<0.7.0 
+|   |   `-- importlib-metadata >=4.6,<5.0 
+|   |       `-- zipp >=0.5 
+|   |-- enzyme >=0.5.2,<0.6.0 
+|   |-- pint >=0.20.1,<0.25.0 
+|   |   |-- flexcache >=0.3 
+|   |   |   `-- typing-extensions * 
+|   |   |-- flexparser >=0.4 
+|   |   |   `-- typing-extensions * (circular dependency aborted here)
+|   |   |-- platformdirs >=2.1.0 
+|   |   `-- typing-extensions >=4.0.0 (circular dependency aborted here)
+|   |-- pymediainfo >=6.0.1,<7.0.0 
+|   |-- pyyaml >=6.0,<7.0 
+|   `-- trakit >=0.2.2,<0.3.0 
+|       |-- babelfish >=0.6.0,<0.7.0 (circular dependency aborted here)
+|       |-- pyyaml >=6.0,<7.0 (circular dependency aborted here)
+|       `-- rebulk >=3.1.0,<4.0.0 
 |-- platformdirs >=3
 |-- pysubs2 >=1.7
-|-- rarfile >=2.7
 |-- requests >=2.0
 |   |-- certifi >=2017.4.17 
 |   |-- charset-normalizer >=2,<4 
@@ -172,7 +189,7 @@ subliminal 2.2.1 Subtitles, faster than your thoughts
 |-- srt >=3.5
 |-- stevedore >=3.0
 |   `-- pbr >=2.0.0 
-`-- tomli >=2
+`-- tomlkit >=0.13.2
 tailer 0.4.1 Python tail is a simple implementation of GNU tail and head.
 tvdb_api 3.0.0 Client implementation for TheTVDB API v2 and v3
 |-- certifi >=14.05.14
